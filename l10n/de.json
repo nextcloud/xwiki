@@ -29,7 +29,7 @@
     "(the Nextcloud app is missing)" : "(Die Nextcloud-App fehlt)",
     "(make sure the Nextcloud application is installed)" : "(Sicherstellen, dass die Nextcloud-App installiert ist)",
     "Could not reach this instance" : "Diese Instanz konnte nicht erreicht werden",
-    "Saving…" : "Speichere …",
+    "Saving…" : "Speichere …",
     "Do you want to notify users about this new instance?" : "Sollen Benutzer über diese neue Instanz benachrichtigt werden?",
     "An error occured while saving the instance." : "Es ist ein Fehler beim Speichern der Instanz aufgetreten.",
     "Sorry, could not save the settings" : "Einstellungen konnten leider nicht gespeichert werden",
