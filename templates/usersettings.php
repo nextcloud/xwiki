@@ -137,7 +137,7 @@ function showInstance(IL10N $l, Instance $instance, $_) {
 					showGetAccessButton($l, $i, $_);
 				} else { ?>
 					<p><?php p($l->t(
-						'Could not contact the wiki at %s. Please try again later, or ask for help to its administrator. The error was: %s',
+						'Could not contact the wiki at %1$s. Please try again later, or ask for help to its administrator. The error was: %2$s',
 						[$_['i']->getPrettyName(), $_['ping']['error']]
 					)); ?></p><?php
 				} ?>
