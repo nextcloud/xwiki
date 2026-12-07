@@ -23,7 +23,7 @@ OC.L10N.register(
     "The page has been successfully saved!" : "Die Seite wurde gespeichert!",
     "An error occurred while saving the page:" : "Es ist ein Fehler beim Speichern der Seite aufgetreten:",
     "This wiki is already registered. We focused it for you." : "Dieses Wiki ist bereits registriert. Es wurde in den Vordergrund gebracht.",
-    "Are you sure you want to remove this instance?" : "Soll diese Instanz wirklich entfernt werden?",
+    "Are you sure you want to remove this instance?" : "Soll diese Instanz entfernt werden?",
     "Removing…" : "Entferne…",
     "An error occured while removing the instance." : "Es ist ein Fehler beim Entfernen der Instanz aufgetreten.",
     "Please try again later." : "Bitte später erneut versuchen.",
