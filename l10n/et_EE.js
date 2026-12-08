@@ -39,6 +39,7 @@ OC.L10N.register(
     "Remove" : "Eemalda",
     "XWiki Instances" : "XWiki serverid",
     "You can add XWiki instances that users will be able to access from Nextcloud." : "Sa saad lisada XWiki servereid, millele kasutajad saavad Nextcloudist ligi.",
+    "Redirect URL" : "Edasisuunamise võrguaadress",
     "Client ID" : "Klienditunnus (Client ID)",
     "URL:" : "Võrguaadress:",
     "Add" : "Lisa",
