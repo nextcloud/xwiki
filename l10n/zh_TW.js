@@ -4,6 +4,7 @@ OC.L10N.register(
     "Saving…" : "正在儲存……",
     "Save" : "儲存",
     "Remove" : "移除",
+    "Redirect URL" : "重新導向 URL",
     "Client ID" : "客戶端 ID",
     "Add" : "新增",
     "URL" : "URL",

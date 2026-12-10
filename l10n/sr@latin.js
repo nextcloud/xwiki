@@ -4,6 +4,7 @@ OC.L10N.register(
     "Save" : "Sačuvaj",
     "Remove" : "Ukloni",
     "Add" : "Dodaj",
+    "URL" : "URL",
     "Notes" : "Beleške",
     "Preferences" : "Postavke",
     "Log out" : "Odjava",
