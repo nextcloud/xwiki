@@ -22,6 +22,19 @@ contents available to guests.
 
 ![Browsing XWiki Content from Nextcloud](doc/browse.mp4)
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log. Tokens are never logged.
+
+| Operation | Logged when |
+| --- | --- |
+| `xwiki.account.connected` | A user connected their XWiki account to an instance through OpenID Connect. |
+| `xwiki.token.created` | A user added an XWiki access token for an instance. |
+| `xwiki.token.deleted` | A user removed their XWiki access token for an instance. |
+| `xwiki.instance.created` | An admin added an XWiki instance. |
+| `xwiki.instance.updated` | An admin replaced the URL of an XWiki instance. |
+| `xwiki.instance.deleted` | An admin removed an XWiki instance. |
+
 ## Installation (for developers)
 
 Place this app in **nextcloud/apps/**
