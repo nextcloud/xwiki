@@ -42,6 +42,7 @@ OC.L10N.register(
     "Remove" : "حذف",
     "XWiki Instances" : "تطبيقات XWiki على الخادوم",
     "You can add XWiki instances that users will be able to access from Nextcloud." : "بإمكانك إضافة تطبيقات XWiki على الخادوم والتي يمكن للمستخدمين استعمالها من نكست كلاود.",
+    "Redirect URL" : "عنوان URL لإعادة التوجيه",
     "Client ID" : "معرف العميل",
     "URL:" : "عنوان URL:",
     "Add" : "إضافة ",
