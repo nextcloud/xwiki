@@ -2,6 +2,7 @@
 
 namespace OCA\Xwiki\Controller;
 
+use OCA\Xwiki\AuditLog\Operation;
 use OCA\Xwiki\Instance;
 use OCA\Xwiki\SettingsManager;
 
@@ -14,6 +15,7 @@ use OCP\AppFramework\Http\RedirectResponse;
 use OCP\AppFramework\Http\NotFoundResponse;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Http\Attribute\NoCSRFRequired;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\Http\Client\IClientService;
 use OCP\IL10N;
 use OCP\IRequest;
@@ -34,6 +36,7 @@ class SettingsController extends Controller {
 	private IURLGenerator $urlGenerator;
 	private IUserManager $userManager;
 	private SettingsManager $settings;
+	private IEventDispatcher $eventDispatcher;
 
 	public function __construct(
 		$appName,
@@ -44,7 +47,8 @@ class SettingsController extends Controller {
 		IRequest $request,
 		IURLGenerator $urlGenerator,
 		IUserManager $userManager,
-		SettingsManager $settings
+		SettingsManager $settings,
+		IEventDispatcher $eventDispatcher
 	) {
 		parent::__construct($appName, $request);
 		$this->l10n = $l10n;
@@ -55,6 +59,7 @@ class SettingsController extends Controller {
 		$this->userManager = $userManager;
 		$this->manager = $manager;
 		$this->settings = $settings;
+		$this->eventDispatcher = $eventDispatcher;
 	}
 
 	#[NoAdminRequired]
@@ -63,6 +68,9 @@ class SettingsController extends Controller {
 		$instanceUrl = $this->request->getParam('i');
 		$token = $this->request->getParam('token');
 		$this->settings->setUserToken($instanceUrl, $token);
+		if (!empty($token)) {
+			$this->eventDispatcher->dispatchTyped(Operation::TokenCreated->event('XWiki token was added for instance %s', ['instanceUrl' => $instanceUrl]));
+		}
 		return new RedirectResponse(
 			$this->urlGenerator->linkToRoute(
 				'settings.PersonalSettings.index',
@@ -172,6 +180,7 @@ class SettingsController extends Controller {
 			}
 
 			$this->settings->setUserToken($instanceURL, $t['access_token']);
+			$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event('XWiki account was connected for instance %s', ['instanceUrl' => $instanceURL]));
 		}
 
 		return new RedirectResponse(
@@ -189,6 +198,7 @@ class SettingsController extends Controller {
 	public function deleteToken(): RedirectResponse {
 		$instanceUrl = $this->request->getParam('i');
 		$this->settings->setUserToken($instanceUrl, '');
+		$this->eventDispatcher->dispatchTyped(Operation::TokenDeleted->event('XWiki token was removed for instance %s', ['instanceUrl' => $instanceUrl]));
 		return new RedirectResponse(
 			$this->urlGenerator->linkToRoute(
 				'settings.PersonalSettings.index',
@@ -257,6 +267,7 @@ class SettingsController extends Controller {
 		$instances[] = ['url' => $url];
 
 		$this->settings->saveAsAppJSON('instances', $instances);
+		$this->eventDispatcher->dispatchTyped(Operation::InstanceCreated->event('XWiki instance %s was added', ['instanceUrl' => $url]));
 
 		$this->maybeNotify($url);
 
@@ -329,6 +340,7 @@ class SettingsController extends Controller {
 		}
 
 		$this->settings->saveAsAppJSON('instances', $instances);
+		$this->eventDispatcher->dispatchTyped(Operation::InstanceUpdated->event('XWiki instance %s was replaced by %s', ['oldUrl' => $oldUrl, 'newUrl' => $found['url']]));
 		$this->maybeNotify($newUrl);
 		return new JSONResponse(['ok' => true, 'url' => $found['url']]);
 	}
@@ -342,6 +354,7 @@ class SettingsController extends Controller {
 				return !empty($instance['url']) && $instance['url'] !== $url;
 			}
 		));
+		$this->eventDispatcher->dispatchTyped(Operation::InstanceDeleted->event('XWiki instance %s was removed', ['instanceUrl' => $url]));
 
 		// TODO: cleanup token from all user's config
 
