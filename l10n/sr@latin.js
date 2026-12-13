@@ -1,6 +1,7 @@
 OC.L10N.register(
     "xwiki",
     {
+    "Saving…" : "Snimam…",
     "Save" : "Sačuvaj",
     "Remove" : "Ukloni",
     "Add" : "Dodaj",

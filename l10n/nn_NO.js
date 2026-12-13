@@ -1,6 +1,7 @@
 OC.L10N.register(
     "xwiki",
     {
+    "Saving…" : "Lagrar…",
     "Save" : "Lagre",
     "Remove" : "Fjern",
     "Client ID" : "Klient-ID",
