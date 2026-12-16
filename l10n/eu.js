@@ -42,6 +42,7 @@ OC.L10N.register(
     "Remove" : "Kendu",
     "XWiki Instances" : "XWiki Instantziak",
     "You can add XWiki instances that users will be able to access from Nextcloud." : "Erabiltzaileek NextCoud-etik sar daitezkeen XWiki instantziak gehitu ditzakezu.",
+    "Redirect URL" : "Birbideraketaren URLa",
     "Client ID" : "Bezeroaren IDa",
     "URL:" : "URL:",
     "Add" : "Gehitu",
