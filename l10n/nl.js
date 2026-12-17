@@ -80,7 +80,7 @@ OC.L10N.register(
     "Use this wiki (%s)" : "Deze wiki gebruiken (%s)",
     "An error happened while getting access to this wiki." : "Er is een fout opgetreden bij het verkrijgen van toegang tot deze wiki.",
     "Please ask its administrator to register this Nextcloud instance." : "Vraag de beheerder van de wiki deze Nextcloud-server te registreren.",
-    "You cancelled the access." : "Je hebt de toegang geannuleerd.",
+    "You cancelled the access." : "Je annuleerde de toegang.",
     "XWiki didn’t provide an access token." : "XWiki heeft geen toegangstoken verstrekt.",
     "Log out" : "Uitloggen",
     "Wikis and Access" : "Wiki's en toegang",
