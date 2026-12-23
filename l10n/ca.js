@@ -4,6 +4,7 @@ OC.L10N.register(
     "Saving…" : "S'està desant…",
     "Save" : "Desar",
     "Remove" : "Suprimir",
+    "Redirect URL" : "URL de redirecció",
     "Client ID" : "ID del client",
     "Add" : "Afegeix",
     "URL" : "URL",
