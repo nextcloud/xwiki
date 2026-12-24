@@ -5,6 +5,7 @@ OC.L10N.register(
     "Save" : "Guardar",
     "Client ID" : "ID del cliente",
     "Add" : "Guardar",
+    "URL" : "URL",
     "Actions" : "Acciones",
     "Notes" : "Notas",
     "Log out" : "Cerrar sesión",
