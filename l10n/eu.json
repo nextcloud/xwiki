@@ -40,6 +40,7 @@
     "Remove" : "Kendu",
     "XWiki Instances" : "XWiki Instantziak",
     "You can add XWiki instances that users will be able to access from Nextcloud." : "Erabiltzaileek NextCoud-etik sar daitezkeen XWiki instantziak gehitu ditzakezu.",
+    "Important: in XWiki, you need to allow dynamic Open ID client registration, or to register this particular Nextcloud instance (static registration). For a static registration, use the following:" : "Garrantzitsua: XWiki-n, OpenID bezeroen erregistro dinamikoa baimendu behar duzu, edo Nextcloud instantzia hau zehazki erregistratu (erregistro estatikoa). Erregistro estatiko baterako, erabili honako hau:",
     "Redirect URL" : "Birbideraketaren URLa",
     "Client ID" : "Bezeroaren IDa",
     "URL:" : "URL:",
