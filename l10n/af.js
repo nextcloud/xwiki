@@ -5,6 +5,7 @@ OC.L10N.register(
     "Save" : "Stoor",
     "Client ID" : "Klant-ID",
     "Add" : "Voeg toe",
+    "URL" : "URL",
     "Actions" : "Aksies",
     "Log out" : "Teken af"
 },

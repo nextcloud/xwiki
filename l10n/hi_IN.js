@@ -5,6 +5,7 @@ OC.L10N.register(
     "Save" : "Save",
     "Remove" : "हटाएँ",
     "Add" : "जोड़ें",
+    "URL" : "URL",
     "Actions" : "क्रियाएँ",
     "Log out" : "लॉग आउट करें",
     "Access" : "एक्सेस"
