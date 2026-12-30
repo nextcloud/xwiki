@@ -2,6 +2,7 @@ OC.L10N.register(
     "xwiki",
     {
     "Saving…" : "正在儲存……",
+    "Check" : "檢查",
     "Save" : "儲存",
     "Remove" : "移除",
     "Redirect URL" : "重新導向 URL",
