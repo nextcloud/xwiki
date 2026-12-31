@@ -130,7 +130,7 @@ import { showError, showInfo } from '@nextcloud/dialogs';
 			currentTarget.textContent = text;
 			currentTarget.disabled = false;
 			alert(
-				t('xwiki', 'An error occured while removing the instance.') + (
+				t('xwiki', 'An error occurred while removing the instance.') + (
 					result?.error
 						? ('\n' + (result.error || ''))
 						: (' ' + t('xwiki', 'Please try again later.'))
@@ -235,7 +235,7 @@ import { showError, showInfo } from '@nextcloud/dialogs';
 			handleInputChange({currentTarget: urlInput});
 		} else {
 			alert(
-				t('xwiki', 'An error occured while saving the instance.') + (
+				t('xwiki', 'An error occurred while saving the instance.') + (
 					result?.error
 						? ('\n' + (result.error || ''))
 						: (' ' + t('xwiki', 'Please try again later.'))
