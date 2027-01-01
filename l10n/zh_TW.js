@@ -13,6 +13,7 @@ OC.L10N.register(
     "Notes" : "Notes",
     "Preferences" : "偏好設定",
     "Log out" : "登出",
+    "Use" : "使用",
     "Access" : "存取"
 },
 "nplurals=1; plural=0;");
